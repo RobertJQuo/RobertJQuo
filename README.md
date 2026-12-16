@@ -1,1 +1,1 @@
-[![Robert's GitHub stats](https://github-stats-extended.vercel.app/api?username=RobertJQuo)](https://github.com/stats-organization/github-stats-extended)
+[![Robert’s public and private GitHub contributions in the last year](https://raw.githubusercontent.com/RobertJQuo/RobertJQuo/stats/contributions.svg)](https://github.com/RobertJQuo#js-contribution-activity-description)

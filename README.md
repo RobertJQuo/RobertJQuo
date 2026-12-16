@@ -1,1 +1,1 @@
-[![Robert’s public and private GitHub contributions in the last year](https://raw.githubusercontent.com/RobertJQuo/RobertJQuo/stats/contributions.svg)](https://github.com/RobertJQuo#js-contribution-activity-description)
+[![Slop in the last year — Robert’s public and private GitHub contributions](https://raw.githubusercontent.com/RobertJQuo/RobertJQuo/stats/contributions.svg)](https://github.com/RobertJQuo#js-contribution-activity-description)
